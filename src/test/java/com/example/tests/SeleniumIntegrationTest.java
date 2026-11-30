@@ -175,6 +175,11 @@ class SeleniumIntegrationTest extends BaseSeleniumIntegrationTest {
         sessionMessagesPanel.showFatal();
         sessionMessagesPanel.waitForAjax();
         assertThat(sessionMessagesPanel.findSessionMessage().getText()).contains("System Error");
+
+        webDriver.get(seleniumBaseUrl + "/results.xhtml");
+        sessionMessagesPanel.showInfo();
+        sessionMessagesPanel.waitForAjax();
+        assertThat(sessionMessagesPanel.findSessionMessage().getText()).contains("PrimeFaces Rocks.");
     }
 
 }
