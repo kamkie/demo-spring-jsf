@@ -56,7 +56,6 @@ val downloadNode = providers.gradleProperty("nodeDownload").map(String::toBoolea
 val spotbugsToolVersion = "4.9.8"
 val jacocoToolVersion = "0.8.14"
 val pmdToolVersion = "7.23.0"
-val primefacesVersion = "15.0.17"
 val gsonVersion = "2.15.0"
 val jnaVersion = "5.19.1"
 val seleniumVersion = "4.54.0"
@@ -64,7 +63,7 @@ val asciiDoctorJVersion = "3.0.1"
 val picocliVersion = "4.7.7"
 val spotbugsAnnotationsVersion = "4.10.5"
 val logstashLogbackEncoderVersion = "9.0"
-val joinfacesVersion = "6.1.2"
+val joinfacesVersion = "6.2.0"
 val primefacesThemesVersion = "1.1.0"
 val rerunnerJupiterVersion = "2.1.6"
 val caffeineVersion = "3.3.1"
@@ -128,8 +127,6 @@ dependencies {
     implementation("net.logstash.logback:logstash-logback-encoder:$logstashLogbackEncoderVersion")
 
     implementation("org.joinfaces:primefaces-spring-boot-starter:$joinfacesVersion")
-    implementation("org.primefaces:primefaces:$primefacesVersion:jakarta")
-    implementation("org.primefaces.extensions:primefaces-extensions:$primefacesVersion:jakarta")
     implementation("org.primefaces.themes:bootstrap:$primefacesThemesVersion")
 
     testImplementation("org.springframework.boot:spring-boot-starter-test")
