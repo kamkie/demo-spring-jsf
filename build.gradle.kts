@@ -30,7 +30,7 @@ plugins {
     id("com.diffplug.spotless") version "8.12.0"
     id("com.github.ben-manes.versions") version "0.67.0"
     id("com.github.spotbugs") version "6.5.15"
-    id("org.springframework.boot") version "4.2.0"
+    id("org.springframework.boot") version "4.2.1"
     id("org.liquibase.gradle") version "3.1.1"
     id("com.github.node-gradle.node") version "7.1.0"
     id("com.adarshr.test-logger") version "4.0.0"
